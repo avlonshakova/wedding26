@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+CALSCALE:GREGORIAN
+PRODID:-//Apple Inc.//macOS 26.4//EN
+VERSION:2.0
+BEGIN:VTIMEZONE
+TZID:Europe/Amsterdam
+BEGIN:DAYLIGHT
+DTSTART:19810329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+TZNAME:CEST
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:19961027T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+TZNAME:CET
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+ATTENDEE;CN="a.v.lonshakova@gmail.com";CUTYPE=INDIVIDUAL;EMAIL="a.v.lons
+ hakova@gmail.com";PARTSTAT=ACCEPTED;ROLE=REQ-PARTICIPANT;X-NUM-GUESTS=0:
+ mailto:a.v.lonshakova@gmail.com
+ATTENDEE;CN="hessel40@gmail.com";CUTYPE=INDIVIDUAL;EMAIL="hessel40@gmail
+ .com";PARTSTAT=NEEDS-ACTION;ROLE=REQ-PARTICIPANT;X-NUM-GUESTS=0:mailto:h
+ essel40@gmail.com
+CREATED:20260329T161453Z
+DESCRIPTION:<p><strong>We are very happy to invite you to our wedding ce
+ lebration on June 6\, 2026\, on Schokland. It will be a small and heartf
+ elt day with an intimate church ceremony\, followed by cake\, bites\, an
+ d time together with our closest family and friends. Below you will find
+  the RSVP form and the invitation link.</strong></p><p><strong>RSVP FORM
+ </strong><br><a href="https://forms.gle/beE5NzeHMwvKag5eA" target="_blan
+ k">https://forms.gle/beE5NzeHMwvKag5eA</a> </p><p><strong>INVITATION LIN
+ K</strong><br><a href="https://hesselanastasia2026.my.canva.site/anastas
+ ia-hessel-wedding-invitation">https://hesselanastasia2026.my.canva.site/
+ anastasia-hessel-wedding-invitation</a> </p>
+DTEND;TZID=Europe/Amsterdam:20260606T173000
+DTSTAMP:20260330T110658Z
+DTSTART;TZID=Europe/Amsterdam:20260606T134500
+LAST-MODIFIED:20260330T110252Z
+LOCATION:Museum Schokland\, Middelbuurt 3\, 8319 AB Schokland\, Netherla
+ nds
+ORGANIZER;CN="a.v.lonshakova@gmail.com";EMAIL="a.v.lonshakova@gmail.com"
+ :mailto:a.v.lonshakova@gmail.com
+SEQUENCE:6
+STATUS:CONFIRMED
+SUMMARY:Wedding: Hessel&Anastasia
+TRANSP:OPAQUE
+UID:3avhmuf8jlq6s51tg40uicr24i@google.com
+END:VEVENT
+END:VCALENDAR
